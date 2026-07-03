@@ -2,10 +2,10 @@ import Link from "next/link";
 
 const navItems = [
   { label: "Journey", href: "/journey" },
-  { label: "Experience", href: "#" },
-  { label: "Lab", href: "#" },
-  { label: "Library", href: "#" },
-  { label: "Contact", href: "#" },
+  { label: "Experience", href: "/experience" },
+  { label: "Lab", href: "/lab" },
+  { label: "Library", href: "/library" },
+  { label: "Contact", href: "/contact" },
 ];
 
 export default function Navigation() {
