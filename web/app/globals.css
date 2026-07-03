@@ -1,8 +1,15 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f8f5ef;
+  --foreground: #1f2933;
+
+  --pravaha-sand: #f8f5ef;
+  --pravaha-blue: #315b72;
+  --pravaha-green: #486b5c;
+  --pravaha-charcoal: #1f2933;
+  --pravaha-slate: #52616b;
+  --pravaha-border: #ded7ca;
 }
 
 @theme inline {
@@ -14,8 +21,8 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #f8f5ef;
+    --foreground: #1f2933;
   }
 }
 
