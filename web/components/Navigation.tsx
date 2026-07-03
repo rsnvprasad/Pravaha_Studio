@@ -1,4 +1,10 @@
-const navItems = ["Journey", "Experience", "Lab", "Library", "Contact"];
+const navItems = [
+  { label: "Journey", href: "/journey" },
+  { label: "Experience", href: "#" },
+  { label: "Lab", href: "#" },
+  { label: "Library", href: "#" },
+  { label: "Contact", href: "#" },
+];
 
 export default function Navigation() {
   return (
@@ -10,8 +16,8 @@ export default function Navigation() {
 
         <div className="hidden items-center gap-6 text-sm text-[#52616b] sm:flex">
           {navItems.map((item) => (
-            <a key={item} href="#" className="transition hover:text-[#315b72]">
-              {item}
+            <a key={item.label} href={item.href} className="transition hover:text-[#315b72]">
+              {item.label}
             </a>
           ))}
         </div>

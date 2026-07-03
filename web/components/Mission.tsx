@@ -14,14 +14,14 @@ export default function Mission() {
         <div className="mt-10 space-y-6 text-lg leading-8 text-[#52616b]">
 
           <p>
-            Rooted in Sanskrit, <strong>Pravaha</strong> signifies an
+            The Sanskrit word <strong>Pravaha</strong> signifies an
             <span className="font-semibold text-[#315b72]">
               {" "}uninterrupted, continuous flow.
             </span>
           </p>
 
           <p>
-            Learning is a life long journey without any destination,
+            Learning is a lifelong journey without any destination,
             filled with curiosity,
             experimentation, reflection,
             and purposeful creation.
