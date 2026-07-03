@@ -1,47 +1,28 @@
 import SectionTitle from "@/components/SectionTitle";
+import { homeContent } from "@/content/home";
 
 export default function Mission() {
   return (
     <section className="bg-white px-6 py-24">
       <div className="mx-auto max-w-4xl text-center">
-
-        <SectionTitle eyebrow="The Pravaha Philosophy" title="Why Pravaha?" />
+        <SectionTitle
+          eyebrow={homeContent.mission.eyebrow}
+          title={homeContent.mission.title}
+        />
 
         <div className="mt-10 space-y-6 text-lg leading-8 text-[#52616b]">
-
-          <p>
-            The Sanskrit word <strong>Pravaha</strong> signifies an
-            <span className="font-semibold text-[#315b72]">
-              {" "}uninterrupted, continuous flow.
-            </span>
-          </p>
-
-          <p>
-            Learning is a lifelong journey without any destination,
-            filled with curiosity,
-            experimentation, reflection,
-            and purposeful creation.
-          </p>
-
-          <p>
-            Pravaha Studio exists to explore ideas,
-            build practical solutions,
-            and openly share knowledge across
-            engineering, artificial intelligence,
-            education, endurance sports,
-            farming, and lifelong learning.
-          </p>
-
+          {homeContent.mission.paragraphs.map((paragraph) => (
+            <p key={paragraph}>{paragraph}</p>
+          ))}
         </div>
 
-        <blockquote className="mt-14 border-l-4 border-[#315b72] pl-6 italic text-xl text-[#315b72] text-left">
-          "Knowledge is divine and grows when it flows."
+        <blockquote className="mt-14 border-l-4 border-[#315b72] pl-6 text-left text-xl italic text-[#315b72]">
+          {homeContent.mission.quote}
         </blockquote>
 
-        {/* <p className="mt-3 text-left text-sm text-[#7d8b94]">
-          — The Pravaha Philosophy
-        </p> */}
-
+        <p className="mt-3 text-left text-sm text-[#7d8b94]">
+          — {homeContent.mission.author}
+        </p>
       </div>
     </section>
   );
