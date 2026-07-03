@@ -2,7 +2,7 @@ export default function Hero() {
   return (
     <section className="flex min-h-screen flex-col items-center justify-center px-6 text-center">
         <p className="mb-6 text-sm uppercase tracking-[0.35em] text-[#486b5c]">
-          Founded by Sri Naga Vara Prasad Reddi
+          Developed by Sri Naga Vara Prasad Reddi
         </p>
 
         <h1 className="text-5xl font-semibold tracking-tight sm:text-7xl">
