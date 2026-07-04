@@ -1,6 +1,6 @@
 export const homeContent = {
   hero: {
-    founder: "Founded by Sri Naga Vara Prasad Reddi",
+    founder: "Developed by Sri Naga Vara Prasad Reddi",
 
     title: "Pravaha Studio",
 
@@ -20,9 +20,9 @@ export const homeContent = {
     title: "Why Pravaha?",
 
     paragraphs: [
-      "Pravaha, derived from Sanskrit, signifies an uninterrupted continuous flow.",
+      "Pravaha, derived from Sanskrit, signifies an uninterrupted, continuous flow.",
 
-      "Learning is a lifelong journey without a destination. It is driven by curiosity, shaped by experience, and strengthened through sharing.",
+      "Learning is a lifelong journey, not a destination. It is driven by curiosity, shaped by experience, and enriched through sharing.",
 
       "Pravaha Studio exists to explore ideas, build practical solutions, and openly share knowledge across engineering, artificial intelligence, education, endurance sports, farming, and lifelong learning.",
     ],

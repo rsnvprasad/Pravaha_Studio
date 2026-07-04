@@ -4,9 +4,10 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 const navItems = [
+  { label: "Home", href: "/" },
   { label: "Journey", href: "/journey" },
   { label: "Experience", href: "/experience" },
-  { label: "Lab", href: "/lab" },
+  { label: "Projects", href: "/lab" },
   { label: "Library", href: "/library" },
   { label: "Contact", href: "/contact" },
 ];
@@ -15,18 +16,16 @@ export default function Navigation() {
   const pathname = usePathname();
 
   return (
-    <header className="fixed left-0 top-0 z-50 w-full border-b border-[#ded7ca]/70 bg-[#f8f5ef]/80 backdrop-blur">
+    <header className="fixed left-0 top-0 z-50 w-full border-b border-[#ded7ca]/70 bg-[#f8f5ef]/85 backdrop-blur-md">
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
         <Link
           href="/"
-          className={`text-sm font-semibold tracking-wide transition ${
-            pathname === "/" ? "text-[#315b72]" : "text-[#1f2933]"
-          }`}
+          className="text-sm font-bold tracking-wide text-[#1f2933] transition hover:text-[#315b72]"
         >
           Pravaha Studio
         </Link>
 
-        <div className="hidden items-center gap-6 text-sm sm:flex">
+        <div className="hidden items-center gap-7 text-sm sm:flex">
           {navItems.map((item) => {
             const isActive = pathname === item.href;
 
