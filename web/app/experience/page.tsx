@@ -1,5 +1,6 @@
 import { experienceContent } from "@/content/experience";
 import { credentials } from "@/content/experience";
+import Image from "next/image";
 
 
 function PillGrid({ items }: { items: string[] }) {
@@ -109,10 +110,12 @@ export default function ExperiencePage() {
         className="rounded-[2rem] border border-[#e5ded4] bg-white p-6 shadow-sm"
       >
         <div className="overflow-hidden rounded-2xl bg-[#f8f5ef]">
-          <img
+          <Image
             src={credential.image}
             alt={credential.title}
-            className="h-48 w-full object-cover"
+            width={700}
+            height={450}
+            className="h-56 w-full object-cover"
           />
         </div>
 

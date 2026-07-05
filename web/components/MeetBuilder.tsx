@@ -1,14 +1,18 @@
+import Image from "next/image";
 export default function MeetBuilder() {
   return (
     <section className="bg-[#f8f5ef] px-6 py-24">
       <div className="mx-auto grid max-w-6xl items-center gap-12 rounded-[2rem] border border-[#e5ded4] bg-white p-8 shadow-sm md:grid-cols-[320px_1fr] md:p-12">
         <div className="flex justify-center">
           <div className="overflow-hidden rounded-full border-4 border-[#f5f1eb] shadow-md">
-            <img
-              src="/images/prasad-profile.jpg"
-              alt="Sri Naga Vara Prasad Reddi"
-              className="h-64 w-64 object-cover"
-            />
+          <Image
+            src="/images/prasad-profile.jpg"
+            alt="Sri Naga Vara Prasad Reddi"
+            width={420}
+            height={420}
+            priority
+            className="rounded-3xl object-cover shadow-xl"
+          />
           </div>
         </div>
 

@@ -1,4 +1,5 @@
 import { beyondEngineering } from "@/content/beyondEngineering";
+import Image from "next/image";
 
 export default function BeyondEngineering() {
   return (
@@ -24,11 +25,13 @@ export default function BeyondEngineering() {
               key={item.title}
               className="overflow-hidden rounded-[2rem] border border-[#e5ded4] bg-white shadow-sm"
             >
-            <div className="flex h-80 items-center justify-center bg-white">
-              <img
+            <div className="relative h-80 w-full bg-white">
+              <Image
                 src={item.image}
                 alt={item.title}
-                className="h-full w-full object-contain p-3"
+                fill
+                sizes="(max-width: 768px) 100vw, 33vw"
+                className="object-contain p-3"
               />
             </div>
 
