@@ -3,7 +3,7 @@ export const journeyContent = {
     eyebrow: "My Journey",
     title: "A Continuous Flow of Learning, Building, and Sharing",
     description:
-      "My journey has never followed a single straight line. Engineering, higher education, endurance sports, artificial intelligence, teaching, and community have grown together as connected streams in one continuous flow.",
+      "My journey has never followed a single straight line. Bachelors in Mechanical Engineering, higher education, endurance sports, Artificial Intelligence, teaching, and community have grown together as connected streams in one continuous flow.",
   },
 
   timeline: [
@@ -33,7 +33,7 @@ export const journeyContent = {
       period: "Along the way",
       title: "Sports as a Teacher",
       description:
-        "Cycling, running, yoga, and endurance training became an important part of my life, teaching patience, consistency, discipline, recovery, and long-term thinking.",
+        "Engineering taught me how systems work. Endurance sports taught me how people grow. Cycling (58,000+ km covering 68% commutes), running (5,700+ km), yoga, and endurance training have been lifelong teachers of patience, discipline, resilience, and continuous improvement. Those same principles guide how I learn, build, and solve engineering problems.",
     },
     {
       phase: "Transformation",

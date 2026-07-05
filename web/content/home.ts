@@ -5,6 +5,7 @@ export const homeContent = {
     title: "Pravaha Studio",
 
     tagline: [
+      "Stay Curious.",
       "Learn Deeply.",
       "Build Purposefully.",
       "Share Openly.",

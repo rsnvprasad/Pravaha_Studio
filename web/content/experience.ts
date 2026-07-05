@@ -33,7 +33,7 @@ export const experienceContent = {
     "Pedestrian Safety",
     "Durability",
     "Strength",
-    "CAE Automation",
+    "CAE Process Automation",
     "Surrogate Modelling",
     "Artificial Intelligence",
   ],
@@ -68,6 +68,7 @@ export const experienceContent = {
     "Abaqus - Implicit & Explicit",
     "OpenRadioss",
     "OptiStruct",
+    "ANSYS Classic & Workbench",
     "HyperMesh",
     "ANSA",
     "META",
@@ -107,3 +108,32 @@ export const experienceContent = {
     },
   ],
 };
+
+export const credentials = [
+  {
+    title: "SAFe® 6 Scrum Master",
+    issuer: "Scaled Agile",
+    issued: "March 2025",
+    image: "/certificates/Prasad_Reddi_SAFe6_SM_Certificate.png",
+    certificateUrl: "/certificates/Prasad_Reddi_SAFe6_SM_Certificate.pdf",
+    tags: ["Agile", "Scrum", "SAFe"],
+  },
+  {
+    title: "Project Management Professional (PMP®)",
+    issuer: "Project Management Institute (PMI)",
+    issued: "January 2025",
+    image: "/certificates/Prasad_Reddi_PMP_Certificate.png",
+    certificateUrl: "/certificates/Prasad_Reddi_PMP_Certificate.pdf",
+    tags: ["Project Management", "Agile", "Leadership", "Delivery"],
+  },
+
+  {
+    title: "Lean Six Sigma Green Belt",
+    issuer: "TÜV SÜD",
+    issued: "June 2019",
+    image: "/certificates/Prasad_Reddi_CLSSGB_Certificate.png",
+    certificateUrl: "/certificates/Prasad_Reddi_CLSSGB_Certificate.pdf",
+    tags: ["Process Improvement", "Quality", "Lean"],
+  },
+
+];

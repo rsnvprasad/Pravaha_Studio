@@ -12,7 +12,7 @@ export default function Footer() {
         </p>
 
         <p className="mt-6 max-w-xl text-sm leading-7 text-[#52616b]">
-          A lifelong journey of engineering, artificial intelligence,
+          A lifelong journey of Engineering, Artificial Intelligence,
           endurance sports, education, agriculture, and continuous learning.
         </p>
 

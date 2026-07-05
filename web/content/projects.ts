@@ -31,7 +31,7 @@ export const projectsContent = {
       ],
       links: {
         github: "https://github.com/rsnvprasad/bumper-beam-crash-surrogate-modeling",
-        huggingFace: "",
+        huggingFace: "https://huggingface.co/datasets/rsnvprasad/bumper-beam-crash-ai-journey/tree/main",
         caseStudy: "https://bumper-beam-crash-ai.streamlit.app/",
       },
     },
@@ -78,7 +78,7 @@ export const projectsContent = {
       technologies: ["Python", "Pandas", "Plotly", "Strava API", "Garmin Data", "Streamlit"],
       links: {
         github: "https://github.com/rsnvprasad/prasads-multi-sports-insights-dashboard",
-        huggingFace: "https://huggingface.co/datasets/rsnvprasad/bumper-beam-crash-ai-journey/tree/main",
+        huggingFace: "",
         caseStudy: "https://prasads-multi-sports-insights-dashboard.streamlit.app/",
       },
     },

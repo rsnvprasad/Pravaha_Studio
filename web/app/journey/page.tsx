@@ -1,4 +1,6 @@
 import { journeyContent } from "@/content/journey";
+import BeyondEngineering from "@/components/BeyondEngineering";
+import AgricultureVision from "@/components/AgricultureVision";
 
 export default function JourneyPage() {
   return (
@@ -16,7 +18,7 @@ export default function JourneyPage() {
           {journeyContent.hero.description}
         </p>
       </section>
-
+      
       <section className="mx-auto mt-24 max-w-4xl">
         <div className="space-y-10">
           {journeyContent.timeline.map((item) => (
@@ -45,6 +47,8 @@ export default function JourneyPage() {
           ))}
         </div>
       </section>
+      <AgricultureVision />
+      <BeyondEngineering />
     </main>
   );
 }

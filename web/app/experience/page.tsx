@@ -1,4 +1,6 @@
 import { experienceContent } from "@/content/experience";
+import { credentials } from "@/content/experience";
+
 
 function PillGrid({ items }: { items: string[] }) {
   return (
@@ -86,10 +88,66 @@ export default function ExperiencePage() {
         <PillGrid items={experienceContent.software} />
       </section>
 
-      <section className="mx-auto mt-24 max-w-5xl text-center">
-        <h2 className="text-3xl font-semibold">Certifications</h2>
-        <PillGrid items={experienceContent.certifications} />
-      </section>
+      <section className="mx-auto mt-24 max-w-6xl px-6">
+        <div className="text-center">
+
+          <h2 className="mt-4 text-3xl font-bold text-[#1f2d3a]">
+            Certifications & Credentials
+          </h2>
+
+          <p className="mx-auto mt-4 max-w-2xl leading-7 text-[#52616b]">
+            Professional certifications and learning milestones that support my work
+            across engineering delivery, agile execution, quality, and continuous learning.
+          </p>
+        </div>
+
+
+  <div className="mt-12 grid gap-8 md:grid-cols-2">
+    {credentials.map((credential) => (
+      <article
+        key={credential.title}
+        className="rounded-[2rem] border border-[#e5ded4] bg-white p-6 shadow-sm"
+      >
+        <div className="overflow-hidden rounded-2xl bg-[#f8f5ef]">
+          <img
+            src={credential.image}
+            alt={credential.title}
+            className="h-48 w-full object-cover"
+          />
+        </div>
+
+        <h3 className="mt-6 text-xl font-semibold text-[#1f2d3a]">
+          {credential.title}
+        </h3>
+
+        <p className="mt-2 text-[#52616b]">{credential.issuer}</p>
+        <p className="mt-1 text-sm text-[#52616b]">
+          Issued: {credential.issued}
+        </p>
+
+        <div className="mt-4 flex flex-wrap gap-2">
+          {credential.tags.map((tag) => (
+            <span
+              key={tag}
+              className="rounded-full bg-[#f5f1eb] px-3 py-1 text-xs font-medium text-[#315b72]"
+            >
+              {tag}
+            </span>
+          ))}
+        </div>
+
+        <a
+          href={credential.certificateUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-6 inline-flex rounded-full border border-[#315b72] px-5 py-2 text-sm font-semibold text-[#315b72] transition hover:bg-[#315b72] hover:text-white"
+        >
+          View Certificate
+        </a>
+      </article>
+    ))}
+  </div>
+</section>
 
       <section className="mx-auto mt-24 max-w-6xl">
         <h2 className="text-center text-3xl font-semibold">
@@ -116,3 +174,4 @@ export default function ExperiencePage() {
     </main>
   );
 }
+
