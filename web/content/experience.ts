@@ -28,6 +28,7 @@ export const experienceContent = {
   ],
 
   domains: [
+    "Multi-Disciplinary Optimization",
     "Crashworthiness",
     "Occupant Safety",
     "Pedestrian Safety",
@@ -55,7 +56,6 @@ export const experienceContent = {
     "Finite Element Analysis",
     "Crash/Explicit Simulations",
     "Strength/Implicit Simulations",
-    "Multi-Disciplinary Optimization",
     "Machine Learning",
     "Engineering Automation",
     "Python Development",
@@ -64,6 +64,7 @@ export const experienceContent = {
   ],
 
   software: [
+    "modeFrontier",
     "LS-DYNA - Implicit & Explicit",
     "Abaqus - Implicit & Explicit",
     "OpenRadioss",
