@@ -1,7 +1,13 @@
 import { experienceContent } from "@/content/experience";
 import { credentials } from "@/content/experience";
 import Image from "next/image";
+import type { Metadata } from "next";
 
+export const metadata: Metadata = {
+  title: "Experience",
+  description:
+    "Pravaha Studio — a continuous journey of curiosity, engineering, artificial intelligence, learning, service, and natural farming.",
+};
 
 function PillGrid({ items }: { items: string[] }) {
   return (

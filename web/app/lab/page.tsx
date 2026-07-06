@@ -1,4 +1,11 @@
 import { projectsContent } from "@/content/projects";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Projects",
+  description:
+    "Pravaha Studio — a continuous journey of curiosity, engineering, artificial intelligence, learning, service, and natural farming.",
+};
 
 type Project = {
   title: string;

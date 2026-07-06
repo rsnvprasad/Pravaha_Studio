@@ -1,6 +1,13 @@
 import { journeyContent } from "@/content/journey";
 import BeyondEngineering from "@/components/BeyondEngineering";
 import AgricultureVision from "@/components/AgricultureVision";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Journey",
+  description:
+    "Pravaha Studio — a continuous journey of curiosity, engineering, artificial intelligence, learning, service, and natural farming.",
+};
 
 export default function JourneyPage() {
   return (

@@ -1,5 +1,12 @@
 import SectionTitle from "@/components/SectionTitle";
 import { knowledgeRiver } from "@/content/knowledgeRiver";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Knowledge River",
+  description:
+    "Pravaha Studio — a continuous journey of curiosity, engineering, artificial intelligence, learning, service, and natural farming.",
+};
 
 export default function LibraryPage() {
   return (

@@ -1,36 +1,54 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Pravaha Studio
 
-## Getting Started
+**Learn Deeply. Build Purposefully. Share Openly.**
 
-First, run the development server:
+Pravaha Studio is a personal engineering, AI, and learning platform by **Sri Naga Vara Prasad Reddi**.
+
+It brings together engineering experience, AI-driven projects, curated learning resources, community service, and a long-term vision for AI-assisted natural farming.
+
+> "The river never flows for itself."  
+> — Pravaha
+
+---
+
+## About
+
+Pravaha means continuous flow.
+
+This website reflects a journey of curiosity, engineering, lifelong learning, building, sharing, and service.
+
+---
+
+## Sections
+
+- 🏠 Home — Introduction to Pravaha Studio and its philosophy
+- 🌊 Journey — My personal journey, values, volunteering, endurance sports, and long-term vision
+- 💼 Experience — Two decades of engineering experience across CAE, crashworthiness, optimization, batteries, and AI
+- 🚀 Projects — Engineering, simulation, and AI proof-of-concepts
+- 📚 Knowledge River — Curated books, papers, repositories, articles, and learning resources
+- 🤝 Contact — Let's learn, build, and collaborate together
+
+---
+
+## Tech Stack
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Vercel
+- GitHub
+
+---
+
+## Run Locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## License
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+This project is released under the MIT License.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Pravaha Studio exists to encourage learning, exploration, and open knowledge sharing.
