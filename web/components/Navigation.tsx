@@ -36,7 +36,12 @@ export default function Navigation() {
             aria-label="Toggle navigation menu"
             aria-expanded={isOpen}
           >
-            {isOpen ? "Close" : "Menu"}
+            <span className="flex items-center gap-2">
+              <span className="text-lg leading-none">
+                {isOpen ? "×" : "☰"}
+              </span>
+              <span>{isOpen ? "Close" : "Menu"}</span>
+            </span>
           </button>
 
           <div className="hidden items-center gap-7 text-sm sm:flex">
